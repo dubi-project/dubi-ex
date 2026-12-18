@@ -1,6 +1,7 @@
 # dubi-ex
 Extension modules for dubi-go.
 
+- data: external databases (PostgreSQL, MySQL, SQLite, MongoDB) with tables, views, models, queries and migrations.
 - [cache](cache/README.md): driver-backed cache with weighted sources and a default in-memory driver.
 - [event](event/README.md): publish/subscribe events with filters, handlers, and weighted sources.
 - [queue](queue/README.md): worker queues with delayed delivery, retries, and dead letters.
